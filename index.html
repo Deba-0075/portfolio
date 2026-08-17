@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debabrata Sahu | AI/ML & Computer Vision Engineer</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-indigo-500 selection:text-white">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#hero" class="text-xl font-bold tracking-tight text-white flex items-center gap-2">
+        <span class="text-indigo-500 font-mono">&lt;DS /&gt;</span> Debabrata Sahu
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#projects" class="hover:text-indigo-400 transition-colors">Projects</a>
+        <a href="#skills" class="hover:text-indigo-400 transition-colors">Skills</a>
+        <a href="#education" class="hover:text-indigo-400 transition-colors">Education</a>
+        <a href="#research" class="hover:text-indigo-400 transition-colors">Research & Awards</a>
+        <a href="#contact" class="hover:text-indigo-400 transition-colors">Contact</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="Debabrata_Sahu_Resume.pdf" download="Debabrata_Sahu_Resume.pdf" target="_blank" class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-semibold rounded-lg border border-slate-700 bg-slate-900 hover:bg-slate-800 text-slate-200 transition-all">
+          <i data-lucide="download" class="w-3.5 h-3.5 text-indigo-400"></i> Download CV
+        </a>
+        <a href="mailto:sahudebabrata004@gmail.com" class="inline-flex items-center justify-center px-4 py-2 text-sm font-medium rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white transition-all shadow-lg shadow-indigo-500/20">
+          Get in Touch
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="pt-32 pb-20 md:pt-40 md:pb-28 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="flex flex-col-reverse lg:flex-row items-center justify-between gap-12">
+      <div class="flex-1 space-y-6 text-center lg:text-left">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-indigo-500/30 bg-indigo-500/10 text-indigo-400 text-xs font-semibold tracking-wide uppercase">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> Available for Roles & Research
+        </div>
+        <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white leading-tight">
+          AI/ML Engineer & <br/>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 via-sky-400 to-emerald-400">
+            Computer Vision Developer
+          </span>
+        </h1>
+        <p class="text-slate-400 text-base sm:text-lg max-w-2xl">
+          Specializing in deep learning, real-time edge vision architectures, and intelligent systems for healthcare, accessibility, and automation. 2x BPUT Hackathon Winner.
+        </p>
+        <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 pt-2">
+          <a href="#projects" class="px-5 py-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium shadow-lg shadow-indigo-600/30 transition-all flex items-center gap-2 text-sm">
+            View Projects <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <a href="Debabrata_Sahu_Resume.pdf" download="Debabrata_Sahu_Resume.pdf" target="_blank" class="px-5 py-2.5 rounded-lg border border-indigo-500/40 bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-300 font-medium transition-all flex items-center gap-2 text-sm">
+            <i data-lucide="file-down" class="w-4 h-4 text-indigo-400"></i> Download Resume
+          </a>
+          <a href="https://github.com/Deba-0075" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg border border-slate-700 bg-slate-900/80 hover:bg-slate-800 text-slate-200 font-medium transition-all flex items-center gap-2 text-sm">
+            <i data-lucide="github" class="w-4 h-4"></i> GitHub
+          </a>
+          <a href="https://www.linkedin.com/in/debabrata-sahu-293ba0304" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-lg border border-slate-700 bg-slate-900/80 hover:bg-slate-800 text-slate-200 font-medium transition-all flex items-center gap-2 text-sm">
+            <i data-lucide="linkedin" class="w-4 h-4 text-sky-400"></i> LinkedIn
+          </a>
+        </div>
+      </div>
+      
+      <!-- Formal Photo Container -->
+      <div class="relative w-48 h-48 sm:w-60 sm:h-60 rounded-2xl p-1 bg-gradient-to-br from-indigo-500 via-sky-500 to-emerald-500 shadow-2xl shadow-indigo-500/20 shrink-0">
+        <img 
+          src="profile.png" 
+          alt="Debabrata Sahu" 
+          class="w-full h-full object-cover object-top rounded-[14px] bg-slate-900"
+          onerror="this.onerror=null; this.src='profile.jpeg';"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Projects Section -->
+  <section id="projects" class="py-20 border-t border-slate-900 bg-slate-950/50 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto space-y-12">
+      <div class="text-center max-w-2xl mx-auto">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-2 font-mono">Portfolio Showcase</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-white">Featured Engineering Projects</h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Project 1: Chest X-ray -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition-all hover:shadow-xl hover:shadow-indigo-500/10">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono text-emerald-400">
+              <span>Deep Learning Ensemble</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">99.62% Acc</span>
+            </div>
+            <h4 class="text-xl font-bold text-white">Chest X-ray Multi-Disease Diagnosis</h4>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Medical image classification detecting COVID-19, Pneumonia, and TB. Uses transfer learning on EfficientNet-B0, DenseNet121, and ResNet50 combined with ensemble voting.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">PyTorch</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">OpenCV</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">DenseNet</span>
+            </div>
+          </div>
+          <div class="pt-6">
+            <a href="https://github.com/Deba-0075/AI-Chest-Xray-Disease-Detection" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-400 hover:text-indigo-300">
+              <i data-lucide="github" class="w-4 h-4"></i> View Repository &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 2: Sign Language -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition-all hover:shadow-xl hover:shadow-indigo-500/10">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono text-amber-400">
+              <span>Accessibility & Vision</span>
+              <span class="px-2 py-0.5 rounded bg-amber-500/10 border border-amber-500/20 font-bold">1st Prize Winner</span>
+            </div>
+            <h4 class="text-xl font-bold text-white">Sign Language to Speech Interpreter</h4>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Real-time bi-directional gesture translation using hand landmark detection with MediaPipe and custom CNNs, integrated with voice synthesis. Won 1st Prize at BPUT Hackathon 2024.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">MediaPipe</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">CNN</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">gTTS</span>
+            </div>
+          </div>
+          <div class="pt-6">
+            <a href="https://github.com/Deba-0075/Sign-to-Speech" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-400 hover:text-indigo-300">
+              <i data-lucide="github" class="w-4 h-4"></i> View Repository &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 3: Solar Panel Cleaning -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition-all hover:shadow-xl hover:shadow-indigo-500/10">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono text-emerald-400">
+              <span>IoT & Computer Vision</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20 font-bold">1st Prize @ BPUT 2025</span>
+            </div>
+            <h4 class="text-xl font-bold text-white">AI Solar Panel Cleaning System</h4>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Awarded 1st Prize at BPUT Hackathon 2025. Built an intelligent system using computer vision to detect dust accumulation on solar panels and integrated a sensor-based automated robotic cleaning mechanism.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">Python</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">OpenCV</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">IoT Sensors</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">Automation</span>
+            </div>
+          </div>
+          <div class="pt-6">
+            <a href="https://www.linkedin.com/in/debabrata-sahu-293ba0304/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-400 hover:text-indigo-300">
+              <i data-lucide="external-link" class="w-4 h-4"></i> View Project on LinkedIn &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 4: Camouflage Detection -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition-all hover:shadow-xl hover:shadow-indigo-500/10">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono text-sky-400">
+              <span>Object Detection & Segmentation</span>
+              <span class="px-2 py-0.5 rounded bg-sky-500/10 border border-sky-500/20">89% Acc</span>
+            </div>
+            <h4 class="text-xl font-bold text-white">Camouflage Detection System</h4>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Designed a computer vision model to detect camouflaged objects using image segmentation and feature extraction on the COD10K dataset. Features custom preprocessing for low-contrast environments.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">Python</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">OpenCV</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">COD10K</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">Segmentation</span>
+            </div>
+          </div>
+          <div class="pt-6">
+            <a href="https://github.com/Deba-0075/Chemouflaged_Object_Detection" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-400 hover:text-indigo-300">
+              <i data-lucide="github" class="w-4 h-4"></i> View Repository &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 5: AI Resume Screening Agent -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition-all hover:shadow-xl hover:shadow-indigo-500/10">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono text-sky-400">
+              <span>LLMs & Agentic AI</span>
+              <span class="px-2 py-0.5 rounded bg-sky-500/10 border border-sky-500/20">-50% API Cost</span>
+            </div>
+            <h4 class="text-xl font-bold text-white">AI Resume Screening Agent</h4>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Autonomous candidate-job matching engine powered by Llama 3.3 70B via Groq. Features single-call document parsing (PDF/DOCX), scoring, and missing-skill gap analytics.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">Llama 3.3 70B</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">Groq API</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">Streamlit</span>
+            </div>
+          </div>
+          <div class="pt-6">
+            <a href="https://github.com/Deba-0075/AI-Resume-Screening-Agent" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-400 hover:text-indigo-300">
+              <i data-lucide="github" class="w-4 h-4"></i> View Repository &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Project 6: COVID-19 Blood Detection -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 flex flex-col justify-between hover:border-indigo-500/50 transition-all hover:shadow-xl hover:shadow-indigo-500/10">
+          <div class="space-y-3">
+            <div class="flex items-center justify-between text-xs font-mono text-emerald-400">
+              <span>Predictive ML Analytics</span>
+              <span class="px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/20">97% Acc</span>
+            </div>
+            <h4 class="text-xl font-bold text-white">COVID-19 Detection via Blood Reports</h4>
+            <p class="text-slate-400 text-sm leading-relaxed">
+              Predictive risk classifier trained on 70,000+ patient samples utilizing hematological blood panel features with exploratory data analysis and feature engineering.
+            </p>
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">Scikit-learn</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">Pandas</span>
+              <span class="px-2 py-0.5 text-xs bg-slate-800 text-slate-300 rounded font-mono">EDA</span>
+            </div>
+          </div>
+          <div class="pt-6">
+            <a href="https://github.com/Deba-0075/covid19-detection-ml" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-indigo-400 hover:text-indigo-300">
+              <i data-lucide="github" class="w-4 h-4"></i> View Repository &rarr;
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Section -->
+  <section id="skills" class="py-20 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-2 font-mono">Stack & Capabilities</h2>
+      <h3 class="text-3xl sm:text-4xl font-extrabold text-white">Technical Skills Matrix</h3>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+      
+      <!-- Languages & Databases -->
+      <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+        <div class="text-indigo-400 font-bold text-sm font-mono mb-3">LANGUAGES & DATABASES</div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">Python</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">SQL Server</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">REST APIs</span>
+        </div>
+      </div>
+
+      <!-- AI, ML & Deep Learning -->
+      <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+        <div class="text-indigo-400 font-bold text-sm font-mono mb-3">AI & DEEP LEARNING</div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">PyTorch</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">TensorFlow</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">Scikit-learn</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">CNNs & Transfer Learning</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">Transformers / LLMs</span>
+        </div>
+      </div>
+
+      <!-- Data Science & Analytics -->
+      <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+        <div class="text-indigo-400 font-bold text-sm font-mono mb-3">DATA SCIENCE & ANALYTICS</div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">NumPy</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">Pandas</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">Matplotlib</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">Seaborn</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">EDA & Feature Eng.</span>
+        </div>
+      </div>
+
+      <!-- Vision & Frameworks -->
+      <div class="bg-slate-900/60 border border-slate-800 rounded-xl p-5">
+        <div class="text-indigo-400 font-bold text-sm font-mono mb-3">VISION & FRAMEWORKS</div>
+        <div class="flex flex-wrap gap-2 text-xs">
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">OpenCV</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">MediaPipe</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">Streamlit</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">Flask</span>
+          <span class="px-2.5 py-1 bg-slate-800 rounded border border-slate-700">Git / GitHub</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="py-20 border-t border-slate-900 bg-slate-950/50 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-2 font-mono">Academic Background</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-white">Education History</h3>
+      </div>
+
+      <div class="max-w-3xl mx-auto space-y-6">
+        <!-- Degree (B.Tech) -->
+        <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-6 relative pl-8 border-l-4 border-l-indigo-500 hover:border-indigo-500/50 transition-all">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
+            <h4 class="text-lg font-bold text-white">B.Tech in Computer Science & Engineering</h4>
+            <span class="text-xs font-mono text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full w-fit">2022 – 2026</span>
+          </div>
+          <p class="text-slate-300 text-sm font-medium">Kalam Institute of Technology, Berhampur</p>
+          <p class="text-xs text-slate-400 mt-1">Affiliated to Biju Patnaik University of Technology (BPUT), Rourkela</p>
+          <div class="mt-3 inline-block text-xs font-mono text-emerald-400 bg-emerald-500/10 px-2.5 py-0.5 rounded border border-emerald-500/20 font-semibold">
+            CGPA: 8.24
+          </div>
+        </div>
+
+        <!-- 12th (CHSE) -->
+        <div class="bg-slate-900/50 border border-slate-800 rounded-xl p-5 relative pl-8 border-l-4 border-l-slate-700 hover:border-slate-600 transition-all">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
+            <h4 class="text-base font-bold text-slate-200">Senior Secondary (12th) – Science</h4>
+            <span class="text-xs font-mono text-slate-400">2020 – 2022</span>
+          </div>
+          <p class="text-sm text-slate-300">Saraswati Vidya Mandir Higher Secondary School, Kalingard, Aska</p>
+          <p class="text-xs text-slate-400 mt-0.5">Council of Higher Secondary Education (CHSE), Odisha</p>
+        </div>
+
+        <!-- 10th (BSE) -->
+        <div class="bg-slate-900/50 border border-slate-800 rounded-xl p-5 relative pl-8 border-l-4 border-l-slate-700 hover:border-slate-600 transition-all">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-1">
+            <h4 class="text-base font-bold text-slate-200">Secondary (10th)</h4>
+            <span class="text-xs font-mono text-slate-400">2019 – 2020</span>
+          </div>
+          <p class="text-sm text-slate-300">Uchhabeswar Up graded Govt Nodal High School, Munigadi</p>
+          <p class="text-xs text-slate-400 mt-0.5">Board of Secondary Education (BSE), Odisha</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Research & Honors -->
+  <section id="research" class="py-20 border-t border-slate-900 bg-slate-950/30 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <h2 class="text-xs font-bold uppercase tracking-widest text-indigo-400 mb-2 font-mono">Academic & Competitive Record</h2>
+        <h3 class="text-3xl sm:text-4xl font-extrabold text-white">Publications & Achievements</h3>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Publications -->
+        <div class="space-y-4">
+          <h4 class="text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="book-open" class="w-5 h-5 text-indigo-400"></i> Research Publications
+          </h4>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-5 space-y-2">
+            <span class="text-xs font-mono text-indigo-400">Roland Institute of Technology (Jan 2025)</span>
+            <div class="font-semibold text-slate-100 text-sm">Analysis on Deep Architectures for Automatic Modulation Classification</div>
+            <p class="text-xs text-slate-400">Investigated deep learning models for accurate signal modulation recognition.</p>
+          </div>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-5 space-y-2">
+            <span class="text-xs font-mono text-emerald-400">2nd Int'l Conf. on Green Innovation (Nov 2025)</span>
+            <div class="font-semibold text-slate-100 text-sm">Adaptive Compression for Dynamic Agricultural Environments: A Theoretical Framework for Real-Time Edge AI</div>
+            <p class="text-xs text-slate-400">Resource-aware deep learning framework optimized for edge devices.</p>
+          </div>
+        </div>
+
+        <!-- Hackathons & Certs -->
+        <div class="space-y-4">
+          <h4 class="text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="trophy" class="w-5 h-5 text-amber-400"></i> Honors & Certifications
+          </h4>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-5 space-y-3">
+            <div class="flex items-start gap-3">
+              <i data-lucide="award" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"></i>
+              <div>
+                <div class="font-semibold text-sm text-slate-100">Two-Time Winner – BPUT Hackathon (2024 & 2025)</div>
+                <div class="text-xs text-slate-400">Awarded 1st place in Accessibility & Sustainability tracks.</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="check-circle" class="w-5 h-5 text-sky-400 shrink-0 mt-0.5"></i>
+              <div>
+                <div class="font-semibold text-sm text-slate-100">Microsoft AI/ML Engineer Professional Certificate</div>
+                <div class="text-xs text-slate-400">Coursera Verified Certification.</div>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <i data-lucide="cloud" class="w-5 h-5 text-indigo-400 shrink-0 mt-0.5"></i>
+              <div>
+                <div class="font-semibold text-sm text-slate-100">Google Cloud & Vertex AI Certified</div>
+                <div class="text-xs text-slate-400">Google Cloud Skills Boost credentials.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer -->
+  <section id="contact" class="py-20 border-t border-slate-900 max-w-4xl mx-auto px-4 sm:px-6 text-center">
+    <h2 class="text-3xl font-extrabold text-white mb-4">Let's Connect & Collaborate</h2>
+    <p class="text-slate-400 text-sm max-w-lg mx-auto mb-8">
+      I'm currently seeking AI/ML engineering opportunities and research collaborations.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4 text-sm font-medium">
+      <a href="mailto:sahudebabrata004@gmail.com" class="px-5 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white flex items-center gap-2 shadow-lg shadow-indigo-600/20">
+        <i data-lucide="mail" class="w-4 h-4"></i> sahudebabrata004@gmail.com
+      </a>
+      <a href="tel:+919078177245" class="px-5 py-3 rounded-lg border border-slate-800 bg-slate-900 hover:bg-slate-800 text-slate-300 flex items-center gap-2">
+        <i data-lucide="phone" class="w-4 h-4"></i> +91 9078177245
+      </a>
+    </div>
+    <div class="mt-16 pt-8 border-t border-slate-900 text-xs text-slate-500 font-mono">
+      &copy; 2026 Debabrata Sahu. Built with Tailwind CSS.
+    </div>
+  </section>
+
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
